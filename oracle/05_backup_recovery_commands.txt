@@ -1,0 +1,19 @@
+Task 2d  Logical backup and recovery (commands only, practical work is not required)
+
+1. Logical backup with the Export utility (Windows command prompt)
+   exp hosp_clerk/Clerk2026@orcl TABLES=(patients,appointments) FILE=hospital_backup.dmp LOG=hospital_exp.log
+
+2. Accidental data loss (SQL*Plus as HOSP_CLERK)
+   DROP TABLE appointments;
+   SELECT COUNT(*) FROM appointments;      -- ORA-00942: table or view does not exist
+
+3. Restore the lost table with the Import utility (Windows command prompt)
+   imp hosp_clerk/Clerk2026@orcl FILE=hospital_backup.dmp TABLES=(appointments) LOG=hospital_imp.log
+
+4. Check the restored data (SQL*Plus as HOSP_CLERK)
+   SELECT COUNT(*) FROM appointments;      -- 12
+   SELECT * FROM patient_visit_summary ORDER BY patient_id;
+
+Other options in Oracle 10g
+   FLASHBACK TABLE appointments TO BEFORE DROP;      -- only if the table is still in the recycle bin
+   expdp / impdp (Data Pump) with a DIRECTORY object  -- faster, server side
