@@ -1,5 +1,4 @@
 -- Task 1.4  Tablespace management  (run in SQL*Plus as SYSTEM or SYS AS SYSDBA)
--- Change the folder below if your Oracle data files are in another place.
 SET LINESIZE 150
 COLUMN file_name FORMAT A60
 COLUMN tablespace_name FORMAT A15
