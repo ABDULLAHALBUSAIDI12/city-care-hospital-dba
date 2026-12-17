@@ -1,0 +1,11 @@
+patient_id,full_name,gender,date_of_birth,national_id,phone,city,blood_group,diagnosis
+1001,Ahmed Al Balushi,M,1985-03-14,10458832,96891234501,Muscat,O+,Type 2 diabetes
+1002,Fatma Al Harthy,F,1992-07-22,11873345,96892345602,Seeb,A+,Asthma
+1003,Salim Al Rawahi,M,1978-11-05,09922471,96893456703,Nizwa,B+,Hypertension
+1004,Maryam Al Lawati,F,2001-01-30,13566209,96894567804,Muscat,AB+,Migraine
+1005,Khalid Al Hinai,M,1969-09-18,08711953,96895678905,Sohar,O-,Coronary artery disease
+1006,Aisha Al Busaidi,F,1988-05-09,10990146,96896789006,Muscat,A-,Pregnancy follow-up
+1007,Yousuf Al Maamari,M,2010-12-01,15220378,96897890107,Barka,B-,Fractured wrist
+1008,Noor Al Kindi,F,1996-04-17,12647790,96898901208,Seeb,O+,Allergic rhinitis
+1009,Hamed Al Siyabi,M,1955-08-25,07305512,96899012309,Nizwa,A+,Chronic kidney disease
+1010,Zainab Al Farsi,F,1983-02-11,10136684,96890123410,Sur,AB-,Thyroid disorder

@@ -1,0 +1,13 @@
+appointment_id,patient_id,doctor_name,department,appointment_date,status,fee
+5001,1001,Dr. Rashid Al Zadjali,Endocrinology,2026-10-05,Completed,15.00
+5002,1002,Dr. Laila Al Amri,Pulmonology,2026-10-07,Completed,12.00
+5003,1003,Dr. Omar Al Shukaili,Cardiology,2026-10-12,Completed,20.00
+5004,1001,Dr. Rashid Al Zadjali,Endocrinology,2026-11-02,Completed,15.00
+5005,1005,Dr. Omar Al Shukaili,Cardiology,2026-11-04,Completed,20.00
+5006,1006,Dr. Huda Al Riyami,Obstetrics,2026-11-10,Completed,18.00
+5007,1007,Dr. Saif Al Wahaibi,Orthopedics,2026-11-15,Completed,25.00
+5008,1004,Dr. Laila Al Amri,Neurology,2026-11-20,Cancelled,0.00
+5009,1009,Dr. Majid Al Habsi,Nephrology,2026-11-25,Completed,22.00
+5010,1005,Dr. Omar Al Shukaili,Cardiology,2026-12-03,Completed,20.00
+5011,1008,Dr. Laila Al Amri,Pulmonology,2026-12-22,Scheduled,12.00
+5012,1001,Dr. Rashid Al Zadjali,Endocrinology,2026-12-28,Scheduled,15.00
