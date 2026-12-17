@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>City Care Hospital database (Flask + SQLite)</h1>
+<p>This small application shows two tables and one view.</p>
+<ul>
+  <li><b>Patients</b>: all columns, including sensitive data.</li>
+  <li><b>Appointments</b>: the visits of each patient.</li>
+  <li><b>Public view</b>: the view <code>patient_public_view</code>, which hides sensitive columns.</li>
+</ul>
+{% endblock %}

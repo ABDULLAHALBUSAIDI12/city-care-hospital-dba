@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>City Care Hospital</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; color: #1f2933; }
+    nav a { margin-right: 18px; color: #0b5cab; text-decoration: none; font-weight: bold; }
+    h1 { font-size: 22px; margin-top: 24px; }
+    code { background: #eef2f6; padding: 4px 8px; display: inline-block; }
+    table { border-collapse: collapse; margin-top: 14px; }
+    th, td { border: 1px solid #b8c2cc; padding: 6px 12px; text-align: left; font-size: 14px; }
+    th { background: #0b5cab; color: white; }
+    tr:nth-child(even) td { background: #f4f7fa; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('patients') }}">Patients</a>
+    <a href="{{ url_for('appointments') }}">Appointments</a>
+    <a href="{{ url_for('public_view') }}">Public view</a>
+  </nav>
+  {% block content %}{% endblock %}
+</body>
+</html>
