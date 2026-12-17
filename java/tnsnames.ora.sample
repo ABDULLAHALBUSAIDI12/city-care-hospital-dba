@@ -1,0 +1,9 @@
+# C:\oracle\product\10.2.0\db_1\NETWORK\ADMIN\tnsnames.ora  (client side)
+ORCL =
+  (DESCRIPTION =
+    (ADDRESS = (PROTOCOL = TCP)(HOST = localhost)(PORT = 1521))
+    (CONNECT_DATA =
+      (SERVER = DEDICATED)
+      (SERVICE_NAME = orcl)
+    )
+  )
